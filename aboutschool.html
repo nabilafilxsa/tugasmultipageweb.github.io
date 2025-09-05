@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>About my school</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+     .header {
+     background-color: #80a1d0;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center; 
+    padding: 10px 20px;
+}
+
+
+    nav {
+      background-color: #a0b7d4;
+      display: flex;
+      justify-content: left;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #90bcee;
+    }
+
+.logo {
+    width: 50px;  
+    height: auto;
+}
+
+    .content {
+      padding: 30px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: #334f75;
+      margin-top: 0;
+      padding-bottom: 10px;
+      border-bottom: 3px solid #334f75; 
+    }
+
+    .school-photo {
+      display: block;                
+      margin: 20px auto;             
+      width: 100%;                   
+      max-width: 700px;                  
+      border-radius: 10px;   
+      border: 5px solid #334f75;         
+    }
+
+    table {
+      font-family: arial, sans-serif;
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    td, th {
+      border: 1px solid #212121;
+      text-align: left;
+      padding: 12px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #ffffff
+    }
+    tr:nth-child(odd) {
+      background-color: #8baddc
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .foto-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .foto-container img {
+      width: 20%; 
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    }
+
+    ul.eskul-list {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 0;
+      list-style-position: inside;
+      text-align: left;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #333;
+      margin: 10px 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      background-color: #829fd9;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .card a:hover {
+      background-color: #b6f2ff;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    #contact i {
+      color: #4facfe;
+      margin-right: 8px;
+    }
+
+    #contact {
+      margin-top: 30px;
+    }
+
+    #contact h2 {
+      border-bottom: 3px solid #00bfff;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+
+    .project1-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .project1 img {
+      width: 200px;
+      border-radius: 10px;
+      border: 2px solid cyan;
+      box-shadow: 0 4px 15px rgba(0,255,255,0.5);
+      transition: transform 0.3s ease;
+    }
+
+    .project1 img:hover {
+      transform: scale(1.05);
+    }
+    
+    /* NEW STYLES ADDED */
+    
+    /* Shadow box for paragraphs */
+    .shadow-box {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin: 20px 0;
+    }
+    
+    /* Table container for better spacing */
+    .table-container {
+      overflow-x: auto;
+      margin: 20px 0;
+      padding: 0 10px;
+    }
+    
+    /* Slider for projects */
+    .projects-slider {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+      padding: 15px 10px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      margin: 20px 0;
+    }
+    
+    .projects-slider::-webkit-scrollbar {
+      height: 8px;
+    }
+    
+    .projects-slider::-webkit-scrollbar-thumb {
+      background: #8baddc;
+      border-radius: 4px;
+    }
+    
+    .project-slide {
+      flex: 0 0 auto;
+      width: 300px;
+      scroll-snap-align: start;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    
+    .project-slide img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    
+    .project-slide a {
+      display: inline-block;
+      margin-top: 10px;
+      background-color: #1c80c8;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    /* NEW: Horizontal photo gallery with smaller images */
+    .horizontal-gallery {
+      display: flex;
+      overflow-x: auto;
+      gap: 15px;
+      padding: 15px 10px;
+      margin: 20px 0;
+      scrollbar-width: thin;
+    }
+    
+    .horizontal-gallery::-webkit-scrollbar {
+      height: 6px;
+    }
+    
+    .horizontal-gallery::-webkit-scrollbar-thumb {
+      background: #8baddc;
+      border-radius: 3px;
+    }
+    
+    .gallery-item {
+      flex: 0 0 auto;
+      width: 180px; /* Lebih kecil dari sebelumnya */
+      text-align: center;
+    }
+    
+    .gallery-item img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #334f75;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    
+    .gallery-item img:hover {
+      transform: scale(1.05);
+    }
+    
+    .gallery-item p {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #334f75;
+      font-weight: 500;
+    }
+
+  /* Container utama */
+#projects {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Judul */
+#projects h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Flexbox untuk box project */
+.project-container {
+  display: flex;
+  gap: 20px;              /* jarak antar box */
+  justify-content: center; /* biar rata tengah */
+  flex-wrap: wrap;         /* kalau layar kecil, otomatis turun */
+}
+
+/* Box Project */
+.project-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 280px;            /* ukuran fix biar sejajar */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover */
+.project-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Judul di dalam box */
+.project-box h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+/* 🔹 RESPONSIVE: Tablet */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
+
+/* 🔹 RESPONSIVE: HP */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    margin: 10px;
+    padding: 15px;
+  }
+  nav {
+    font-size: 14px;
+  }
+  h1, h2 {
+    font-size: 20px;
+  }
+}
+
+    footer {
+      background-color: #8baddc;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+      </style>
+</head>
+<body>
+
+<header class="header">
+    <img src="logo_nemtas-removebg-preview.png" alt="Logo Kiri" class="logo">
+
+    <div class="title-container">
+        <h1>Jejak Digital Seorang Pelajar</h1>
+        <p>Ringkasan profil pribadi dan data sekolah.</p>
+    </div>
+
+    <img src="logo rpl.png" alt="Logo Kanan" class="logo">
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="aboutschool.html">About My School</a>
+    <a href="tutorial.html">Tutorial</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="content" id="aboutschool">
+    <img src="nemtas.jpeg" alt="nemtas" class="school-photo">
+    <h2>About My School</h2>
+    
+    <div class="shadow-box">
+        <p>SMK Negeri 6 Kota Tangerang Selatan adalah sekolah menengah kejuruan yang memiliki dua bidang keahlian yaitu Bidang Keahlian Teknologi Komputer dan Informatika serta Seni dan Industri Kreatif. SMK Negeri 6  Kota Tangerang Selatan memiliki 3 Program Keahlian/Jurusan yaitu Teknik Jaringan Komputer dan Telekomunikasi, Pemrograman Perangkat Lunak dan Gim, dan Produksi dan Siaran Program Televisi.</p>
+    </div>
+</div>
+
+<div class="foto-container">
+    <img src="logo rpl.png" alt="Foto Kiri">
+    <img src="logo tkj.png" alt="Foto Tengah">
+    <img src="logo bc.png" alt="Foto Kanan">
+</div>
+
+<div class="shadow-box">
+    <p>SMK Negeri 6 Kota Tangerang Selatan berdiri dari tahun 2016. Gedung SMK Negeri 6 Kota Tangerang Selatan dibangun 3 lantai dengan luas bangunan 3.000 m2 yang berdiri diatas lahan seluas 4.000 m2. SMK Negeri 6 Kota Tangerang Selatan berdiri atas dasar SK Pendirian yang diterbitkan pada tanggal 9 Juni 2015 dengan nomor 800/1740.1-Dispend/201.</p>
+
+    <p>Visi : "Mewujudkan peserta didik berakhlak mulia, berkarakter, kompeten, berdaya saing global dan berjiwa entrepreneurship dengan semangat Pancasila."</p>
+
+    <p>Misi :</p>
+    <ul>
+        <li>Menjadikan peserta didik berkepribadian yang luhur, berkarakter dan berakhlak mulia.</li>
+        <li>Menyelenggarakan pendidikan berpusat pada peserta didik yang berbasis kompetensi.</li>
+        <li>Membimbing peserta didik agar menjadi generasi penerus yang mampu menguasai ilmu pengetahuan dan teknologi dalam memenuhi pasar global.</li>
+        <li>Meningkatkan mutu pendidikan yang relevan dengan kebutuhan dunia usaha dan industri.</li>
+        <li>Menumbuhkan jiwa entrepreneurship pada peserta didik melalui intrakurikuler dan ekstrakurikuler.</li>
+        <li>Meningkatkan kualitas mutu lulusan agar menjadi tenaga profesional di bidangnya.</li>
+        <li>Meningkatkan kualitas SDM dan kualitas pembinaan kesiswaan dalam mewujudkan IMTAQ dan Sikap kemandirian.</li>
+        <li>Menumbuhkan budaya positif dan budaya literasi lingkungan sekolah.</li>
+    </ul>
+</div>
+
+<div class="shadow-box">
+    <blockquote>
+        Informasi ini diambil dari situs resmi SMK Negeri 6 Kota Tangerang Selatan.
+        <footer>
+            Sumber: <a href="https://smkn6-tangsel.sch.id/about/" target="_blank">Website SMKN 6</a>
+        </footer>
+    </blockquote>
+</div>
+
+<section class="content">
+    <h2>Jadwal Kegiatan</h2>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Hari</th>
+                    <th>Kegiatan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Senin</td>
+                    <td>Upacara</td>
+                </tr>
+                <tr>
+                    <td>Selasa</td>
+                    <td>Ketarunaan (Minggu ganjil) / PJBL Mapel - Ipas, B.Indo, B.Inggris, Produktif (Minggu genap)</td>       
+                </tr>
+                <tr>
+                    <td>Rabu</td>
+                    <td>Panggung literasi (Minggu ganjil) / Kepramukaan (Minggu genap)</td>
+                </tr>
+                <tr>
+                    <td>Kamis</td>
+                    <td>Senam (Minggu ganjil) / Kebersihan (Minggu genap)</td>
+                </tr>
+                <tr>
+                    <td>Jum'at</td>
+                    <td>Jum'at Berkah</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="shadow-box">
+        <p>Dan di SMKN 6 Kota Tangerang Selatan juga memiliki beberapa ekstrakurikuler yang bisa diikkuti oleh siswa.</p>
+    </div>
+    
+    <h2>Daftar Ekstrakurikuler</h2>
+    <ul class="eskul-list">
+        <li>1. Pramuka</li>
+        <li>2. Paskibra</li>
+        <li>3. PMR (Palang Merah Remaja)</li>
+        <li>4. Basket</li>
+        <li>5. Tari</li>
+        <li>6. Deutsch club</li>
+        <li>7. Netsia</li>
+        <li>8. Sevisi</li>
+        <li>9. Karate</li>
+        <li>10. Dream Achievers</li>
+        <li>11. Enterpreneur</li>
+        <li>12. Paduan Suara</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <!-- Project Slider -->
+    <div class="projects-slider">
+        <div class="project-slide">
+              <h3>Membuat Batik Kawangan Banten</h3>
+    <div class="horizontal-gallery">
+        <div class="gallery-item">
+            <img src="ngebatik 1.jpg" alt="Proses membatik 1">
+            <p>Proses Membatik</p>
+        </div>
+        <div class="gallery-item">
+            <img src="ngebatik2.jpg" alt="Proses membatik 2">
+        </div>
+        <div class="gallery-item">
+            <img src="ngebatik 3.jpg" alt="Proses membatik 3">
+            <p>Proses pewarnaan</p>
+        </div>
+    </div>
+            <a href="https://www.instagram.com/reel/DC6uyTwPvtwEAL14lBwd-e8qukIcPx_tIKmU7c0/?igsh=NTRoNjk1Mm81ZXY4">Watch Video</a>
+        </div>
+
+    <div class="project-container">
+    <div class="project-box">
+      <h3>Project Ipas Wawancara</h3>
+      <p>Melakukan wawancara ke perusahaan</p>
+      <a href="https://vt.tiktok.com/ZSAv7oAC6/">Watch Video</a>
+    </div>
+    <div class="project-box">
+      <h3>Project Ipas Membuat Bucket</h3>
+      <p>Mendaur ulang barang bekas dengan barang bekas</p>
+      <a href="https://vt.tiktok.com/ZSAv7oxeU/">Watch Video</a>
+    </div>
+    <div class="project-box">
+      <h3>Project Ipas membuat sabun cuci piring</h3>
+      <p>Membuat sabun cuci piring dengan bahan sederhana</p>
+      <a href="https://vt.tiktok.com/ZSAvv14eT/">Watch Video</a>
+    </div>
+  </div>
+  
+</section>
+       
+</section>
+<footer>
+    <p>&copy; 2025. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

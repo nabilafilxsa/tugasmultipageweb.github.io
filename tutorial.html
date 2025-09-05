@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tutorial</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+     .header {
+      background-color: #80a1d0;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center; 
+    padding: 10px 20px;
+}
+
+
+    nav {
+      background-color: #99b4d4;
+      display: flex;
+      justify-content: left;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #90bcee;
+    }
+
+.logo {
+    width: 50px;  
+    height: auto;
+}
+    .navbar {
+      background-color: #8baddc;
+      display: flex;
+      justify-content: center;
+    }
+
+    .navbar a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      background-color:#334f75;
+    }
+
+    .content {
+      padding: 30px 20px;
+    }
+
+    h2 {
+  color: #334f75;
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #334f75; 
+}
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .video-container {
+  max-width: 900px;
+  margin: 40px auto;        /* center */
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.video-container h2 {
+  color: #1a3c6e;
+  margin-bottom: 15px;
+}
+
+.video-container p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Biar video responsive */
+.video-box {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* 🔹 RESPONSIVE: Tablet */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
+
+/* 🔹 RESPONSIVE: HP */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    margin: 10px;
+    padding: 15px;
+  }
+  nav {
+    font-size: 14px;
+  }
+  h1, h2 {
+    font-size: 20px;
+  }
+}
+
+    footer {
+      background-color: #8baddc;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <img src="logo_nemtas-removebg-preview.png" alt="Logo Kiri" class="logo">
+
+    <div class="title-container">
+        <h1>Jejak Digital Seorang Pelajar</h1>
+        <p>Ringkasan profil pribadi dan data sekolah.</p>
+    </div>
+
+    <img src="logo rpl.png" alt="Logo Kanan" class="logo">
+</header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="aboutschool.html">About My School</a>
+    <a href="tutorial.html">Tutorial</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <body>
+   <section class="video-list">
+  <div class="video-container">
+  <h2>📽️ Video Tutorial Membuat E-Sertifikat Menggunakan Canva</h2>
+  <iframe width="360" height="315" src="https://www.youtube.com/embed/iVjy0nNZMac?si=4fa9kxB0ea-IkkYR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+  </iframe>
+  <p>
+    Video ini berisi panduan praktis dan cepat tentang cara membuat 
+    <strong>E-Sertifikat di Canva</strong> dengan mudah, terutama jika kamu ingin 
+    memasukkan <strong>banyak nama peserta sekaligus</strong> tanpa harus mengetik 
+    satu per satu. Tutorial ini sangat cocok untuk siswa, mahasiswa, guru, maupun panitia acara 
+    yang ingin menghemat waktu, mengurangi kesalahan, dan menghasilkan 
+    sertifikat digital yang rapi dan profesional.
+  </p>
+  </div>
+   </section>
+
+  <footer>
+   <p>&copy; 2025. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
+

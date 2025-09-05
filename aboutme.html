@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>About me</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background-color: #80a1d0;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center; 
+    padding: 10px 20px;
+}
+
+
+    nav {
+      background-color: #a0b7d4;
+      display: flex;
+      justify-content: left;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #90bcee;
+    }
+
+
+.logo {
+    width: 50px;  
+    height: auto;
+}
+
+    .content {
+      padding: 30px 20px;
+    }
+
+    h2 {
+  color: #334f75;
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #334f75; 
+}
+
+.profile-photo {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.profile-photo img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #334f75; 
+}
+
+.content {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  line-height: 1.7;
+  font-family: Arial, sans-serif;
+  text-align: justify;
+}
+
+/* Foto-container biar rapi */
+.foto-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px auto;
+  max-width: 900px;
+  flex-wrap: wrap;
+}
+
+.foto-container img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.foto-container img:hover {
+  transform: scale(1.05);
+}
+
+/* Motivation Word Box */
+.motivation-box {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px 25px;
+  background: linear-gradient(135deg, #f9f9f9, #eaf7ff);
+  border-left: 6px solid #0077cc;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  font-style: italic;
+}
+
+.motivation-box h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #0077cc;
+}
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* 🔹 RESPONSIVE: Tablet */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
+
+/* 🔹 RESPONSIVE: HP */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    margin: 10px;
+    padding: 15px;
+  }
+  nav {
+    font-size: 14px;
+  }
+  h1, h2 {
+    font-size: 20px;
+  }
+}
+
+    footer {
+      background-color: #8baddc;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+</style>
+</head>
+  <header class="header">
+    <img src="logo_nemtas-removebg-preview.png" alt="Logo Kiri" class="logo">
+
+    <div class="title-container">
+        <h1>Jejak Digital Seorang Pelajar</h1>
+        <p>Ringkasan profil pribadi dan data sekolah.</p>
+    </div>
+
+    <img src="logo rpl.png" alt="Logo Kanan" class="logo">
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="aboutschool.html">About My School</a>
+    <a href="tutorial.html">Tutorial</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+<body>
+  <div class="profile-photo">
+  <img src="pdh mirror.jpg" alt="Foto Saya">
+</div>
+
+  <div class="content" id="aboutme">
+     <h2>About me</h2>
+    <p>你好！我的名字是纳比拉·菲尔扎·普特里，
+      <p> I'm a student currently studying at a vocational high school. I'm interested in technology, particularly programming and web design. I enjoy trying new things and constantly learning to improve.
+I enjoy learning how to create clean, responsive, and user-friendly web designs. I'm currently deepening my understanding of front-end development using basic HTML, CSS, and JavaScript, and am also beginning to learn UI/UX concepts.</p>
+    <p>
+I believe that the learning process is an ongoing journey. Through the small projects I work on, I strive to continuously improve my technical skills while developing a more structured and creative way of thinking.
+I am accustomed to learning independently through various digital resources, such as video tutorials and online documentation. In the learning process, I believe that consistency and curiosity are the keys to continuous growth. I have also become accustomed to using several tools such as Visual Studio Code, Figma, and Canva to support the design and development process of projects. Several school assignments and personal projects have become places for me to learn to apply the concepts I have learned.
+</p>
+    <p>I believe that the learning process is an ongoing journey. Through the small projects I work on, I strive to continuously improve my technical skills while developing a more structured and creative way of thinking.</p>
+    <p>I am accustomed to learning independently through various digital resources, such as video tutorials and online documentation. In the learning process, I believe that consistency and curiosity are the keys to continuous growth. I have also become accustomed to using tools such as Visual Studio Code, Figma, and Canva to support the design and development of projects. Several school assignments and personal projects have become opportunities for me to apply the concepts I have learned.</p>
+    <p>I continue to practice my English skills while developing my communication skills, as I believe that language proficiency and effective interaction are just as important as technical skills in the ever-evolving world of technology.</p>
+    <div class="foto-container">
+    <img src="musik.jpeg" alt="Foto Kiri">
+    <img src="editing.jpeg" alt="Foto Tengah">
+    <img src="nature.jpg" alt="Foto Tengah">
+    <img src="watching.jpeg" alt="Foto Kanan">
+  <p>In addition to studying vocational subjects, I also have several hobbies such as listening to pop, rock, and R&B music. I also like trying new things such as digital design, exploring nature, and watching movies, Korean dramas, or Formula One. On top of all that, I also like learning new languages little by little, such as Mandarin.</p>
+  </div>
+  </div>
+
+  <div class="motivation-box" id="aboutme">
+    <p><strong>Motivation Word :</strong> “Hard work. More than you would ever think! It’s 10 percent luck and 90 percent hard work.”
+      - Carlos Sainz Jr.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
+
